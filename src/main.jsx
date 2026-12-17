@@ -19,6 +19,27 @@ function Marked({ children }) {
   return <>{parts.map((part, i) => i % 2 ? <strong key={i}>{part}</strong> : part)}</>;
 }
 
+const distractors = {
+  'fixed, uniform composition':['variable composition','a non-uniform composition','a variable ratio of components'],
+  'one type of atom':['two or more different elements','different types of atoms in a fixed ratio','molecules of several compounds'],
+  'two or more different elements':['one type of atom','isotopes of a single element','unbonded substances'],
+  'chemically bonded':['physically mixed','dissolved in water','separated by filtration'],
+  'fixed ratio':['variable ratio','random arrangement','changing proportion'],
+  'different numbers of neutrons':['different numbers of protons','different numbers of electrons in neutral atoms','identical mass numbers'],
+  'high probability of finding an electron':['certain location of an electron','fixed path followed by an electron','region containing only protons'],
+  'simplest whole-number ratio':['actual number of atoms','mass ratio of the isotopes','number of molecules in a mole'],
+  'actual number of atoms':['simplest whole-number ratio of atoms','mass of a single atom','number of moles in a sample'],
+  'average kinetic energy':['total potential energy','average potential energy','total kinetic energy'],
+  'equal numbers of molecules':['equal masses of gas','equal numbers of atoms','equal densities of gas'],
+  'proton donor':['proton acceptor','electron-pair acceptor','electron-pair donor'],
+  'proton acceptor':['proton donor','electron-pair acceptor','electron-pair donor'],
+};
+function shuffleItems(items) {
+  const result = [...items];
+  for (let i=result.length-1;i>0;i--) { const j=Math.floor(Math.random()*(i+1)); [result[i],result[j]]=[result[j],result[i]]; }
+  return result;
+}
+
 function App() {
   const [activeTopic, setActiveTopic] = useState('Structure 1');
   const [level, setLevel] = useState('SL');
@@ -58,10 +79,14 @@ function App() {
   const quizOptions = useMemo(() => {
     if (!quizCard) return [];
     const correct = quizCard.definition.match(/\*\*([^*]+)\*\*/)?.[1];
-    const alternatives = cards.filter(c => c.goal === 'memorize' && c.id !== quizCard.id).map(c => c.definition.match(/\*\*([^*]+)\*\*/)?.[1]).filter(v => v && v !== correct);
-    const unique = [...new Set(alternatives)].slice(0, 3);
-    return [...unique, correct].sort((a,b) => (a || '').localeCompare(b || ''));
-  }, [quizCard]);
+    const normalized = correct.toLowerCase();
+    const curated = distractors[normalized] || [];
+    const sameSection = cards.filter(c => c.goal === 'memorize' && c.id !== quizCard.id && c.topic === quizCard.topic && (level === 'HL' || c.level !== 'HL'));
+    const others = cards.filter(c => c.goal === 'memorize' && c.id !== quizCard.id && c.topic !== quizCard.topic && (level === 'HL' || c.level !== 'HL'));
+    const phrases = list => shuffleItems(list).flatMap(c => [...c.definition.matchAll(/\*\*([^*]+)\*\*/g)].map(m=>m[1]));
+    const unique = [...new Set([...curated, ...phrases(sameSection), ...phrases(others)].filter(v => v && v.toLowerCase() !== normalized && !v.toLowerCase().includes(normalized) && !normalized.includes(v.toLowerCase())))];
+    return shuffleItems([...unique.slice(0,3), correct]);
+  }, [quizCard, level]);
   const toggleKnown = () => { if (!card) return; setKnown(prev => prev.includes(card.id) ? prev.filter(id => id !== card.id) : [...prev, card.id]); };
   const randomize = () => {
     if (shuffle) { setShuffle(false); setOrder([]); setIndex(0); return; }
