@@ -1,3 +1,6 @@
+import { zh } from './zh.js';
+import documentCards from './unit1-doc.json';
+
 // Vocabulary is based on named terms and explicit definitions in Syllabus2025.pdf.
 // **Bold phrases** identify the core idea to retain in an exam definition.
 const rows = [
@@ -192,7 +195,28 @@ const rows = [
 ['Tools','Inquiry 3','Extrapolation','SL','Estimating a value **beyond the range of measured data**.'],
 ];
 
-export const cards = rows.map(([topic, code, term, level, definition], index) => ({
+const originalCards = rows.map(([topic, code, term, level, definition], index) => ({
   id: `${topic.toLowerCase().replaceAll(' ','-')}-${code.toLowerCase().replaceAll(' ','-')}-${index}`,
-  topic, code, term, level, definition
+  topic, code, term, level, definition,
+  zhTerm: zh[term]?.[0] || term,
+  zhDefinition: zh[term]?.[1] || definition
 }));
+
+const aliases = {
+  'Kinetic Molecular Theory (KMT)':'Kinetic molecular theory', 'Intermolecular forces (IMFs)':'Intermolecular forces',
+  'Isotopes':'Isotope', 'Relative atomic mass (Aᵣ)':'Relative atomic mass (Ar)',
+  'Main energy level / Shell (n)':'Main energy level', 'Sublevel / Subshell (s, p, d, f)':'Sublevel',
+  "Hund's rule":'Hund’s rule', 'Mole (n)':'Mole', 'Relative formula mass (Mᵣ)':'Relative formula mass (Mr)',
+  'Molar mass (M)':'Molar mass', 'Molar concentration (c)':'Molar concentration',
+  "Avogadro's law":'Avogadro’s law', 'Kelvin (K)':'Kelvin temperature',
+  'Line emission spectrum':'Line spectrum'
+};
+const merged = [...originalCards];
+for (const item of documentCards) {
+  const canonical = aliases[item.term] || item.term;
+  const existing = merged.findIndex(card => card.topic === 'Structure 1' && card.term.toLowerCase() === canonical.toLowerCase());
+  const entry = { ...item, term: canonical, topic:'Structure 1', id: existing >= 0 ? merged[existing].id : `structure-1-doc-${item.term.toLowerCase().replace(/[^a-z0-9]+/g,'-')}` };
+  if (existing >= 0) merged[existing] = { ...merged[existing], ...entry };
+  else merged.push(entry);
+}
+export const cards = merged.map(card => ({ ...card, goal:card.goal || (card.definition.includes('**') ? 'memorize' : 'recognize') }));

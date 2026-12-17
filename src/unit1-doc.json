@@ -1,0 +1,947 @@
+[
+  {
+    "term": "Matter",
+    "zhTerm": "物质",
+    "definition": "Anything that has mass and occupies space (volume).",
+    "zhDefinition": "任何具有质量并占据空间（体积）的东西。",
+    "goal": "recognize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Pure substance",
+    "zhTerm": "纯净物",
+    "definition": "Matter with a **fixed, uniform composition** and **distinct, constant physical properties** (e.g., sharp melting/boiling point); either an element or a compound.",
+    "zhDefinition": "具有**固定、均匀组成**和**明确、恒定物理性质**（如固定熔点/沸点）的物质；可以是单质或化合物。",
+    "goal": "memorize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Element",
+    "zhTerm": "元素 / 单质",
+    "definition": "A primary constituent of matter made of **one type of atom** (atoms with the **same atomic number / number of protons**) that **cannot be chemically broken down** into simpler substances.",
+    "zhDefinition": "由**同一种原子**（具有**相同原子序数/质子数**的原子）组成的基本物质，**不能通过化学方法分解**为更简单的物质。",
+    "goal": "memorize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Atom",
+    "zhTerm": "原子",
+    "definition": "The smallest unit of an element that retains the chemical properties of that element.",
+    "zhDefinition": "构成元素的最小微粒，保留该元素的化学性质。",
+    "goal": "recognize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Compound",
+    "zhTerm": "化合物",
+    "definition": "A pure substance consisting of atoms of **two or more different elements** **chemically bonded** together in a **fixed ratio**.",
+    "zhDefinition": "由**两种或多种不同元素**的原子按**固定比例**通过**化学键结合**而成的纯净物。",
+    "goal": "memorize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Molecule",
+    "zhTerm": "分子",
+    "definition": "**Two or more atoms chemically (covalently) bonded together (can be an element, like O₂, or a compound, like H₂O).**",
+    "zhDefinition": "**由两个或多个原子通过化学键（共价键）结合在一起形成的微粒（可以是单质如 O₂，也可以是化合物如 H₂O）。**",
+    "goal": "memorize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Mixture",
+    "zhTerm": "混合物",
+    "definition": "A physical combination of **two or more substances** (elements or compounds) in **no fixed ratio** that are **not chemically bonded**, retain their **individual properties**, and can be separated by **physical methods**.",
+    "zhDefinition": "由**两种或多种物质**（单质或化合物）按**任意比例（无固定比例）**物理混合而成，各组分间**没有化学键结合**，保留**各自的化学性质**，并可通过**物理方法**分离。",
+    "goal": "memorize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Homogeneous mixture",
+    "zhTerm": "均相混合物",
+    "definition": "A mixture with a **uniform composition** and **same properties throughout** (exists as a single phase, with no visible boundaries between components).",
+    "zhDefinition": "具有**均匀组成**且各处**性质相同**的混合物（呈单一相，组分间无肉眼可见的界面）。",
+    "goal": "memorize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Heterogeneous mixture",
+    "zhTerm": "非均相混合物",
+    "definition": "A mixture with a **non-uniform composition** consisting of **two or more distinct phases** (components are visibly separate).",
+    "zhDefinition": "组成**不均匀**、由**两个或多个明显不同的相**组成的混合物（组分在视觉上可区分）。",
+    "goal": "memorize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Solution",
+    "zhTerm": "溶液",
+    "definition": "A homogeneous mixture of a solute (dissolved substance) uniformly dispersed in a solvent (dissolving medium).",
+    "zhDefinition": "由溶质（被溶解的物质）均匀分散在溶剂（溶解介质）中形成的均相混合物。",
+    "goal": "recognize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Aqueous solution (aq)",
+    "zhTerm": "水溶液",
+    "definition": "A solution in which water is the solvent.",
+    "zhDefinition": "以水为溶剂的溶液。",
+    "goal": "recognize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Physical property",
+    "zhTerm": "物理性质",
+    "definition": "A characteristic that can be observed or measured without changing the chemical identity (composition) of the substance.",
+    "zhDefinition": "无需改变物质的化学组成（化学本质）即可观察或测量的性质。",
+    "goal": "recognize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Chemical property",
+    "zhTerm": "化学性质",
+    "definition": "A characteristic describing a substance's ability to undergo a chemical change to form new substances.",
+    "zhDefinition": "描述物质发生化学变化并生成新物质能力的性质。",
+    "goal": "recognize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Filtration",
+    "zhTerm": "过滤",
+    "definition": "Separates an insoluble solid from a liquid using a porous barrier, based on differences in particle size (or solubility). The trapped solid is the residue; the liquid that passes through is the filtrate.",
+    "zhDefinition": "利用多孔屏障，依据颗粒大小（或溶解度）的差异将不溶性固体与液体分离的方法。留在滤纸上的固体为滤渣，通过滤纸的液体为滤液。",
+    "goal": "recognize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Evaporation",
+    "zhTerm": "蒸发",
+    "definition": "Separates a soluble solid from a liquid solvent by heating until the solvent vaporizes, leaving the solid behind (exploits differences in boiling point / volatility).",
+    "zhDefinition": "通过加热使溶剂汽化，从而将可溶性固体与液体溶剂分离的方法（利用沸点/挥发性的差异）。",
+    "goal": "recognize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Crystallization",
+    "zhTerm": "结晶",
+    "definition": "Separates a dissolved solid from a solution by cooling a hot, saturated solution so that solubility decreases and pure solid crystals form.",
+    "zhDefinition": "通过冷却热的饱和溶液使溶质的溶解度降低，从而析出纯净固体晶体的分离方法。",
+    "goal": "recognize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Simple distillation",
+    "zhTerm": "简单蒸馏",
+    "definition": "Separates a liquid solvent from a dissolved solid (or two liquids with widely different boiling points) via vaporization followed by condensation.",
+    "zhDefinition": "通过先汽化后冷凝的过程，将液体溶剂与溶解的固体（或沸点相差很大的两种液体）分离的方法。",
+    "goal": "recognize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Fractional distillation",
+    "zhTerm": "分馏",
+    "definition": "Separates a mixture of miscible liquids with close boiling points using a fractionating column (relies on repeated vaporization and condensation).",
+    "zhDefinition": "使用分馏柱（通过反复汽化与冷凝）分离沸点相近的互溶液体混合物的方法。",
+    "goal": "recognize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Paper chromatography",
+    "zhTerm": "纸层析 / 纸色谱法",
+    "definition": "Separates components of a mixture based on differences in solubility in the mobile phase (solvent) and affinity/adsorption to the stationary phase (paper).",
+    "zhDefinition": "依据混合物各组分在流动相（溶剂）中溶解度的差异以及对固定相（滤纸）亲和力/吸附力的差异进行分离的方法。",
+    "goal": "recognize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Solvation / Dissolution",
+    "zhTerm": "溶解",
+    "definition": "Adding a solvent to dissolve a soluble component while leaving an insoluble component behind, based on differences in solubility.",
+    "zhDefinition": "加入溶剂使可溶组分溶解、留下不溶组分的过程，依据各组分溶解度的差异。",
+    "goal": "recognize",
+    "code": "1.1.1",
+    "level": "SL"
+  },
+  {
+    "term": "Kinetic Molecular Theory (KMT)",
+    "zhTerm": "分子动理论",
+    "definition": "A model explaining the physical properties of matter based on the arrangement, spacing, and constant random motion of particles.",
+    "zhDefinition": "基于微粒的排列方式、间距以及持续无规则运动来解释物质物理性质的理论模型。",
+    "goal": "recognize",
+    "code": "1.1.2",
+    "level": "SL"
+  },
+  {
+    "term": "State symbols",
+    "zhTerm": "物态符号",
+    "definition": "Notation in chemical equations showing physical state: (s) solid, (l) liquid, (g) gas, and (aq) aqueous.",
+    "zhDefinition": "化学方程式中表示物质物理状态的符号：（s）固体、（l）液体、（g）气体、（aq）水溶液。",
+    "goal": "recognize",
+    "code": "1.1.2",
+    "level": "SL"
+  },
+  {
+    "term": "Solid",
+    "zhTerm": "固体",
+    "definition": "**Fixed shape and fixed volume**; particles are **closely packed in a regular arrangement**, **vibrate about fixed positions**, and have the **strongest intermolecular forces**.",
+    "zhDefinition": "具有**固定形状和固定体积**；微粒**紧密规则排列**，在**固定位置附近振动**，具有**最强的分子间作用力**。",
+    "goal": "memorize",
+    "code": "1.1.2",
+    "level": "SL"
+  },
+  {
+    "term": "Liquid",
+    "zhTerm": "液体",
+    "definition": "**Fixed volume but no fixed shape** (takes shape of container); particles are **close together in an irregular arrangement**, can **slide/move past one another**, and have **intermediate intermolecular forces**.",
+    "zhDefinition": "具有**固定体积但无固定形状**（随容器形状变化）；微粒**排列较紧密但无规则**，能够**彼此滑动/移动**，分子间作用力**中等**。",
+    "goal": "memorize",
+    "code": "1.1.2",
+    "level": "SL"
+  },
+  {
+    "term": "Gas",
+    "zhTerm": "气体",
+    "definition": "**No fixed shape or volume** (fills container); particles are **far apart**, move in **rapid, random motion**, and have **negligible intermolecular forces**.",
+    "zhDefinition": "**无固定形状和固定体积**（充满容器）；微粒间**距离很大**，做**高速无规则运动**，分子间作用力**可忽略不计**。",
+    "goal": "memorize",
+    "code": "1.1.2",
+    "level": "SL"
+  },
+  {
+    "term": "Intermolecular forces (IMFs)",
+    "zhTerm": "分子间作用力",
+    "definition": "Forces of attraction between neighboring particles (molecules/atoms) that determine physical state and melting/boiling points.",
+    "zhDefinition": "相邻微粒（分子/原子）之间的吸引力，决定物质的物理状态和熔沸点。",
+    "goal": "recognize",
+    "code": "1.1.2",
+    "level": "SL"
+  },
+  {
+    "term": "Melting (Fusion)",
+    "zhTerm": "熔化",
+    "definition": "Phase change from solid to liquid; endothermic (absorbs thermal energy to overcome IMFs).",
+    "zhDefinition": "从固态变为液态的物态变化；属于吸热过程（吸收热能以克服分子间作用力）。",
+    "goal": "recognize",
+    "code": "1.1.2",
+    "level": "SL"
+  },
+  {
+    "term": "Freezing (Solidification)",
+    "zhTerm": "凝固",
+    "definition": "Phase change from liquid to solid; exothermic (releases thermal energy as IMFs form).",
+    "zhDefinition": "从液态变为固态的物态变化；属于放热过程（形成分子间作用力时释放热能）。",
+    "goal": "recognize",
+    "code": "1.1.2",
+    "level": "SL"
+  },
+  {
+    "term": "Vaporization",
+    "zhTerm": "汽化",
+    "definition": "Phase change from liquid to gas (includes boiling and evaporation); endothermic.",
+    "zhDefinition": "从液态变为气态的物态变化（包括沸腾和蒸发）；属于吸热过程。",
+    "goal": "recognize",
+    "code": "1.1.2",
+    "level": "SL"
+  },
+  {
+    "term": "Condensation",
+    "zhTerm": "液化 / 凝结",
+    "definition": "Phase change from gas to liquid; exothermic.",
+    "zhDefinition": "从气态变为液态的物态变化；属于放热过程。",
+    "goal": "recognize",
+    "code": "1.1.2",
+    "level": "SL"
+  },
+  {
+    "term": "Sublimation",
+    "zhTerm": "升华",
+    "definition": "Phase change directly from solid to gas (bypassing liquid state); endothermic.",
+    "zhDefinition": "直接从固态变为气态（不经过液态）的物态变化；属于吸热过程。",
+    "goal": "recognize",
+    "code": "1.1.2",
+    "level": "SL"
+  },
+  {
+    "term": "Deposition",
+    "zhTerm": "凝华",
+    "definition": "Phase change directly from gas to solid (bypassing liquid state); exothermic.",
+    "zhDefinition": "直接从气态变为固态（不经过液态）的物态变化；属于放热过程。",
+    "goal": "recognize",
+    "code": "1.1.2",
+    "level": "SL"
+  },
+  {
+    "term": "Boiling vs. Evaporation",
+    "zhTerm": "沸腾 vs. 蒸发",
+    "definition": "Boiling occurs throughout the entire liquid at a fixed temperature (boiling point); evaporation occurs only at the surface at temperatures below the boiling point.",
+    "zhDefinition": "沸腾在固定温度（沸点）下于液体内部和表面同时发生；蒸发仅在低于沸点的温度下于液体表面发生。",
+    "goal": "recognize",
+    "code": "1.1.2",
+    "level": "SL"
+  },
+  {
+    "term": "Melting point",
+    "zhTerm": "熔点",
+    "definition": "The fixed temperature at which a solid and liquid exist in equilibrium (pure substances have a sharp melting point; mixtures melt over a temperature range).",
+    "zhDefinition": "固态与液态处于平衡状态时的固定温度（纯净物具有明确/尖锐的熔点，混合物则在一定的温度范围内熔化）。",
+    "goal": "recognize",
+    "code": "1.1.2",
+    "level": "SL"
+  },
+  {
+    "term": "Heating / Cooling curve",
+    "zhTerm": "加热 / 冷却曲线",
+    "definition": "A graph of temperature against time (or heat added/removed) showing temperature changes and phase transitions at a constant rate of energy transfer.",
+    "zhDefinition": "在恒定热量传递速率下，表示温度随时间（或吸放热量）变化及物态转变的图像。",
+    "goal": "recognize",
+    "code": "1.1.2",
+    "level": "SL"
+  },
+  {
+    "term": "Plateau (on a heating curve)",
+    "zhTerm": "平台期 / 恒温段",
+    "definition": "A region where temperature remains constant during a change of state because added thermal energy is used to overcome intermolecular forces (increasing potential energy) rather than increasing average kinetic energy.",
+    "zhDefinition": "物态变化过程中温度保持恒定的区段；此时吸收的热能用于克服分子间作用力（增加势能），而不是增加微粒的平均动能。",
+    "goal": "recognize",
+    "code": "1.1.2",
+    "level": "SL"
+  },
+  {
+    "term": "Temperature (T)",
+    "zhTerm": "温度",
+    "definition": "A measure of the **average kinetic energy (Eₖ)** of the particles in a substance. (Markschemes penalize omitting \"average\".)",
+    "zhDefinition": "物质中微粒**平均动能（Eₖ）**的量度。（评分标准中漏写“平均”会扣分。）",
+    "goal": "memorize",
+    "code": "1.1.3",
+    "level": "SL"
+  },
+  {
+    "term": "Kelvin (K)",
+    "zhTerm": "开尔文",
+    "definition": "The SI unit of absolute temperature, directly proportional to the average kinetic energy of particles; converted via T(K) = t(°C) + 273.15.",
+    "zhDefinition": "绝对温度的国际标准单位（SI 单位），与微粒的平均动能成正比；换算公式为 T(K) = t(°C) + 273.15。",
+    "goal": "recognize",
+    "code": "1.1.3",
+    "level": "SL"
+  },
+  {
+    "term": "Absolute zero (0 K)",
+    "zhTerm": "绝对零度",
+    "definition": "The theoretical lowest possible temperature (−273.15 °C) at which particles have zero (minimum) kinetic energy and translational motion ceases.",
+    "zhDefinition": "理论上的最低温度（−273.15 °C），此时微粒具有零（最小）动能，平动停止。",
+    "goal": "recognize",
+    "code": "1.1.3",
+    "level": "SL"
+  },
+  {
+    "term": "Kinetic energy (Eₖ)",
+    "zhTerm": "动能",
+    "definition": "Energy a particle possesses due to its motion; increases when temperature increases.",
+    "zhDefinition": "微粒因运动而具有的能量；随温度升高而增大。",
+    "goal": "recognize",
+    "code": "1.1.3",
+    "level": "SL"
+  },
+  {
+    "term": "Potential energy",
+    "zhTerm": "势能",
+    "definition": "Energy associated with the position/spacing of particles relative to one another; increases during a change of state as intermolecular forces are overcome.",
+    "zhDefinition": "与微粒间相对位置/间距相关的能量；在物态变化过程中随着分子间作用力被克服而增大。",
+    "goal": "recognize",
+    "code": "1.1.3",
+    "level": "SL"
+  },
+  {
+    "term": "Nucleus",
+    "zhTerm": "原子核",
+    "definition": "The small, dense, positively charged center of an atom containing protons and neutrons.",
+    "zhDefinition": "位于原子中心、体积小、密度大、带正电的部分，包含质子和中子。",
+    "goal": "recognize",
+    "code": "1.2.1",
+    "level": "SL"
+  },
+  {
+    "term": "Subatomic particles",
+    "zhTerm": "亚原子粒子",
+    "definition": "The fundamental particles that make up an atom: protons, neutrons, and electrons.",
+    "zhDefinition": "构成原子的基本微粒：质子、中子和电子。",
+    "goal": "recognize",
+    "code": "1.2.1",
+    "level": "SL"
+  },
+  {
+    "term": "Nucleon",
+    "zhTerm": "核子",
+    "definition": "A particle found in the nucleus of an atom (either a proton or a neutron).",
+    "zhDefinition": "存在于原子核中的粒子（即质子或中子）。",
+    "goal": "recognize",
+    "code": "1.2.1",
+    "level": "SL"
+  },
+  {
+    "term": "Proton (p⁺)",
+    "zhTerm": "质子",
+    "definition": "A subatomic particle located in the nucleus with a relative mass of 1 and a relative charge of +1.",
+    "zhDefinition": "位于原子核中的亚原子粒子，相对质量为 1，相对电荷为 +1。",
+    "goal": "recognize",
+    "code": "1.2.1",
+    "level": "SL"
+  },
+  {
+    "term": "Neutron",
+    "zhTerm": "中子",
+    "definition": "A subatomic particle located in the nucleus with a relative mass of 1 and a relative charge of 0 (neutral).",
+    "zhDefinition": "位于原子核中的亚原子粒子，相对质量为 1，相对电荷为 0（呈电中性）。",
+    "goal": "recognize",
+    "code": "1.2.1",
+    "level": "SL"
+  },
+  {
+    "term": "Electron (e⁻)",
+    "zhTerm": "电子",
+    "definition": "A subatomic particle occupying the space outside the nucleus with a negligible relative mass (≈ 1/1836 or 0.0005) and a relative charge of −1.",
+    "zhDefinition": "占据核外空间的亚原子粒子，相对质量可忽略不计（约 1/1836 或 0.0005），相对电荷为 −1。",
+    "goal": "recognize",
+    "code": "1.2.1",
+    "level": "SL"
+  },
+  {
+    "term": "Atomic number (Z)",
+    "zhTerm": "原子序数",
+    "definition": "The **number of protons** in the nucleus of an atom; it **identifies the element**. (In a neutral atom, it also equals the **number of electrons**.)",
+    "zhDefinition": "原子核中的**质子数**，用于**确定元素种类**。（在电中性原子中也等于**电子数**。）",
+    "goal": "memorize",
+    "code": "1.2.1",
+    "level": "SL"
+  },
+  {
+    "term": "Mass number (A)",
+    "zhTerm": "质量数",
+    "definition": "The **total number of protons and neutrons** (nucleons) in the nucleus of an atom.",
+    "zhDefinition": "原子核中**质子与中子的总数**（核子总数）。",
+    "goal": "memorize",
+    "code": "1.2.1",
+    "level": "SL"
+  },
+  {
+    "term": "Nuclear symbol notation",
+    "zhTerm": "核素符号表示法",
+    "definition": "Standard representation of an atom or ion showing the element symbol (X), mass number (A) as a superscript, and atomic number (Z) as a subscript.",
+    "zhDefinition": "表示原子或离子的标准符号，包含元素符号（X）、左上角上标质量数（A）以及左下角下标原子序数（Z）。",
+    "goal": "recognize",
+    "code": "1.2.1",
+    "level": "SL"
+  },
+  {
+    "term": "Ion",
+    "zhTerm": "离子",
+    "definition": "A charged particle formed when an atom (or group of atoms) gains or loses electrons (the number of protons does not change).",
+    "zhDefinition": "原子（或原子团）得到或失去电子后形成的带电微粒（质子数不变）。",
+    "goal": "recognize",
+    "code": "1.2.1",
+    "level": "SL"
+  },
+  {
+    "term": "Cation",
+    "zhTerm": "阳离子",
+    "definition": "A **positively charged ion** formed by the loss of electrons (fewer electrons than protons).",
+    "zhDefinition": "**通过失去电子形成的带正电的离子（电子数少于质子数）。**",
+    "goal": "memorize",
+    "code": "1.2.1",
+    "level": "SL"
+  },
+  {
+    "term": "Anion",
+    "zhTerm": "阴离子",
+    "definition": "A **negatively charged ion** formed by the gain of electrons (more electrons than protons).",
+    "zhDefinition": "**通过得到电子形成的带负电的离子（电子数多于质子数）。**",
+    "goal": "memorize",
+    "code": "1.2.1",
+    "level": "SL"
+  },
+  {
+    "term": "Isotopes",
+    "zhTerm": "同位素",
+    "definition": "**Atoms of the same element** (same atomic number / number of protons) with **different numbers of neutrons** (different mass numbers).",
+    "zhDefinition": "**同种元素的原子（具有相同的原子序数/质子数），但具有不同的中子数（不同的质量数）。**",
+    "goal": "memorize",
+    "code": "1.2.2",
+    "level": "SL"
+  },
+  {
+    "term": "Chemical properties of isotopes",
+    "zhTerm": "同位素的化学性质",
+    "definition": "Identical for isotopes of the same element because they have the same electron configuration (same number of valence electrons).",
+    "zhDefinition": "同种元素的同位素具有相同的化学性质，因为它们的电子排布相同（价电子数相同）。",
+    "goal": "recognize",
+    "code": "1.2.2",
+    "level": "SL"
+  },
+  {
+    "term": "Physical properties of isotopes",
+    "zhTerm": "同位素的物理性质",
+    "definition": "Different (e.g., density, melting/boiling point, rate of diffusion) because isotopes have different masses.",
+    "zhDefinition": "具有不同的物理性质（如密度、熔沸点、扩散速率），因为同位素的质量不同。",
+    "goal": "recognize",
+    "code": "1.2.2",
+    "level": "SL"
+  },
+  {
+    "term": "Relative isotopic abundance",
+    "zhTerm": "同位素相对丰度",
+    "definition": "The percentage or proportion of each naturally occurring isotope present in a sample of an element.",
+    "zhDefinition": "元素样品中各种天然存在同位素所占的百分比或比例。",
+    "goal": "recognize",
+    "code": "1.2.2",
+    "level": "SL"
+  },
+  {
+    "term": "Relative atomic mass (Aᵣ)",
+    "zhTerm": "相对原子质量",
+    "definition": "The **weighted average mass** of the naturally occurring isotopes of an element **relative to 1/12th the mass of a carbon-12 (¹²C) atom**. (Has **no units**.)",
+    "zhDefinition": "**某元素天然存在同位素的加权平均质量与一个碳-12（¹²C）原子质量的 1/12 之比。（无单位。）**",
+    "goal": "memorize",
+    "code": "1.2.2",
+    "level": "SL"
+  },
+  {
+    "term": "Mass spectrum",
+    "zhTerm": "质谱图",
+    "definition": "A graph plotting relative abundance (or relative intensity) on the y-axis against mass-to-charge ratio (m/z) on the x-axis, used to determine isotopic composition and relative atomic mass (Aᵣ).",
+    "zhDefinition": "以纵轴为相对丰度（或相对强度）、横轴为质荷比（m/z）绘制的图谱，用于确定同位素组成和相对原子质量（Aᵣ）。",
+    "goal": "recognize",
+    "code": "1.2.3",
+    "level": "HL"
+  },
+  {
+    "term": "Mass-to-charge ratio (m/z)",
+    "zhTerm": "质荷比",
+    "definition": "The mass of an ion divided by its charge. For singly charged ions (1+), m/z is numerically equal to the relative isotopic mass.",
+    "zhDefinition": "离子的质量除以其电荷数。对于单电荷离子（1+），m/z 在数值上等于相对同位素质量。",
+    "goal": "recognize",
+    "code": "1.2.3",
+    "level": "HL"
+  },
+  {
+    "term": "Peak / Signal",
+    "zhTerm": "峰 / 信号",
+    "definition": "A vertical line on a mass spectrum where the x-axis position indicates the m/z (mass) of an isotope/ion and the height (or area) indicates its relative abundance.",
+    "zhDefinition": "质谱图上的垂直谱线，其横坐标位置表示同位素/离子的 m/z（质量），峰高（或峰面积）表示其相对丰度。",
+    "goal": "recognize",
+    "code": "1.2.3",
+    "level": "HL"
+  },
+  {
+    "term": "Electromagnetic spectrum",
+    "zhTerm": "电磁波谱",
+    "definition": "The full range of electromagnetic radiation ordered by wavelength and frequency (from radio waves to gamma rays, including infrared, visible light, and ultraviolet).",
+    "zhDefinition": "按波长和频率排列的全部电磁辐射范围（从无线电波到伽马射线，包括红外线、可见光和紫外线）。",
+    "goal": "recognize",
+    "code": "1.3.1",
+    "level": "SL"
+  },
+  {
+    "term": "Wavelength (λ)",
+    "zhTerm": "波长",
+    "definition": "The distance between two consecutive crests or troughs of a wave, typically measured in meters (m) or nanometers (nm); inversely proportional to frequency and energy.",
+    "zhDefinition": "波上两个相邻波峰或波谷之间的距离，通常以米（m）或纳米（nm）为单位；与频率和能量成反比。",
+    "goal": "recognize",
+    "code": "1.3.1",
+    "level": "SL"
+  },
+  {
+    "term": "Frequency (ν)",
+    "zhTerm": "频率",
+    "definition": "The number of wave cycles passing a fixed point per second, measured in hertz (Hz or s⁻¹); directly proportional to energy.",
+    "zhDefinition": "每秒通过某固定点的波的周期数，单位为赫兹（Hz 或 s⁻¹）；与能量成正比。",
+    "goal": "recognize",
+    "code": "1.3.1",
+    "level": "SL"
+  },
+  {
+    "term": "Photon",
+    "zhTerm": "光子",
+    "definition": "A discrete packet (quantum) of electromagnetic energy emitted or absorbed when an electron transitions between energy levels.",
+    "zhDefinition": "电子在能级间跃迁时发射或吸收的离散电磁能量包（能量量子）。",
+    "goal": "recognize",
+    "code": "1.3.1",
+    "level": "SL"
+  },
+  {
+    "term": "Continuous spectrum",
+    "zhTerm": "连续光谱",
+    "definition": "A spectrum containing **all wavelengths (or frequencies)** of visible light with **no gaps** between them.",
+    "zhDefinition": "包含可见光**所有波长（或频率）**且彼此之间**没有间断/空隙**的光谱。",
+    "goal": "memorize",
+    "code": "1.3.1",
+    "level": "SL"
+  },
+  {
+    "term": "Line emission spectrum",
+    "zhTerm": "线状发射光谱",
+    "definition": "A spectrum showing **only specific, discrete wavelengths (or frequencies)** of light emitted when **excited electrons fall back to lower energy levels**, providing evidence for quantized (discrete) energy levels.",
+    "zhDefinition": "**激发态电子回落到较低能级**时发射出的**仅包含特定、离散波长（或频率）**的光谱，为量子化（离散）能级的存在提供了证据。",
+    "goal": "memorize",
+    "code": "1.3.1",
+    "level": "SL"
+  },
+  {
+    "term": "Ground state",
+    "zhTerm": "基态",
+    "definition": "The **lowest energy state** of an atom or electron.",
+    "zhDefinition": "原子或电子的**最低能量状态**。",
+    "goal": "memorize",
+    "code": "1.3.1",
+    "level": "SL"
+  },
+  {
+    "term": "Excited state",
+    "zhTerm": "激发态",
+    "definition": "An **unstable, higher energy state** reached when an electron absorbs a specific amount (quantum) of energy and moves to a higher energy level.",
+    "zhDefinition": "电子**吸收特定量（量子）的能量**并跃迁到**更高能级**后所处的**不稳定高能状态**。",
+    "goal": "memorize",
+    "code": "1.3.1",
+    "level": "SL"
+  },
+  {
+    "term": "Convergence limit",
+    "zhTerm": "收敛极限",
+    "definition": "The point at highest frequency / energy where the lines in an emission spectrum merge into a continuum, corresponding to the electron escaping the atom (ionization).",
+    "zhDefinition": "发射光谱中处于最高频率/能量、谱线合并为连续区的极限位置，对应电子脱离原子（发生电离）。",
+    "goal": "recognize",
+    "code": "1.3.1",
+    "level": "SL"
+  },
+  {
+    "term": "Main energy level / Shell (n)",
+    "zhTerm": "主能级 / 电子层",
+    "definition": "The principal energy level occupied by electrons, given an integer value n = 1, 2, 3, ..., which can hold a maximum of 2n² electrons.",
+    "zhDefinition": "电子所处的主能级，用整数 n = 1, 2, 3, ... 表示，最多可容纳 2n² 个电子。",
+    "goal": "recognize",
+    "code": "1.3.5",
+    "level": "SL"
+  },
+  {
+    "term": "Sublevel / Subshell (s, p, d, f)",
+    "zhTerm": "亚层 / 分层",
+    "definition": "Divisions within a main energy level of successively higher energies (s < p < d < f) containing specific numbers of orbitals (1, 3, 5, and 7 respectively).",
+    "zhDefinition": "主能级内能量依次递增的细分能级（s < p < d < f），分别包含特定数量的轨道（1、3、5、7 个）。",
+    "goal": "recognize",
+    "code": "1.3.5",
+    "level": "SL"
+  },
+  {
+    "term": "Atomic orbital",
+    "zhTerm": "原子轨道",
+    "definition": "A **region of space around the nucleus** where there is a **high probability of finding an electron**; each orbital can hold a maximum of two electrons with opposite spin.",
+    "zhDefinition": "原子核周围**找到电子概率较高的空间区域**；每个轨道最多可容纳两个自旋方向相反的电子。",
+    "goal": "memorize",
+    "code": "1.3.5",
+    "level": "SL"
+  },
+  {
+    "term": "s orbital",
+    "zhTerm": "s 轨道",
+    "definition": "An orbital with a spherical shape",
+    "zhDefinition": "呈球形的原子轨道",
+    "goal": "recognize",
+    "code": "1.3.5",
+    "level": "SL"
+  },
+  {
+    "term": "p orbital",
+    "zhTerm": "p 轨道",
+    "definition": "An orbital with a dumbbell (figure-of-eight) shape",
+    "zhDefinition": "呈哑铃形（纺锤形）的原子轨道",
+    "goal": "recognize",
+    "code": "1.3.5",
+    "level": "SL"
+  },
+  {
+    "term": "Electron spin",
+    "zhTerm": "电子自旋",
+    "definition": "An intrinsic property of electrons represented as spin-up (↑) or spin-down (↓); two electrons sharing an orbital must have opposite spins.",
+    "zhDefinition": "电子的固有属性，用向上（↑）或向下（↓）箭头表示；处于同一轨道的两个电子自旋方向必须相反。",
+    "goal": "recognize",
+    "code": "1.3.5",
+    "level": "SL"
+  },
+  {
+    "term": "Electron configuration",
+    "zhTerm": "电子排布式",
+    "definition": "The distribution of electrons across energy levels, sublevels, and orbitals in an atom or ion (e.g., 1s² 2s² 2p⁶).",
+    "zhDefinition": "原子或离子中电子在各能级、亚层和轨道中的分布表示法（如 1s² 2s² 2p⁶）。",
+    "goal": "recognize",
+    "code": "1.3.5",
+    "level": "SL"
+  },
+  {
+    "term": "Condensed electron configuration",
+    "zhTerm": "简写电子排布式",
+    "definition": "Shorthand notation using the preceding noble gas in square brackets to represent core electrons, followed by the outer electrons (e.g., [Ne] 3s² 3p¹).",
+    "zhDefinition": "用方括号内上一周期稀有气体符号代表内层电子、后接外层电子的简写排布法（如 [Ne] 3s² 3p¹）。",
+    "goal": "recognize",
+    "code": "1.3.5",
+    "level": "SL"
+  },
+  {
+    "term": "Orbital diagram (arrow-in-box)",
+    "zhTerm": "轨道表示式（电子排布图）",
+    "definition": "A visual representation of electron configuration using boxes for orbitals and half-arrows (↑↓) to show electrons and their spins.",
+    "zhDefinition": "用方框表示轨道、用半箭头（↑↓）表示电子及其自旋方向的电子排布图示。",
+    "goal": "recognize",
+    "code": "1.3.5",
+    "level": "SL"
+  },
+  {
+    "term": "Aufbau principle",
+    "zhTerm": "构造原理 / 能量最低原理",
+    "definition": "Electrons fill atomic orbitals in order of **increasing energy**, starting from the **lowest energy orbital available**.",
+    "zhDefinition": "电子按照**能量由低到高**的顺序填充原子轨道，优先填入**可用的最低能量轨道**。",
+    "goal": "memorize",
+    "code": "1.3.5",
+    "level": "SL"
+  },
+  {
+    "term": "Pauli exclusion principle",
+    "zhTerm": "泡利不相容原理",
+    "definition": "A **maximum of two electrons** can occupy any single atomic orbital, and they must have **opposite spins**.",
+    "zhDefinition": "任何一个原子轨道中**最多只能容纳两个电子**，且这两个电子的**自旋方向必须相反**。",
+    "goal": "memorize",
+    "code": "1.3.5",
+    "level": "SL"
+  },
+  {
+    "term": "Hund's rule",
+    "zhTerm": "洪特规则",
+    "definition": "When filling **orbitals of equal energy**, electrons **occupy orbitals singly first** with **parallel spins** before **pairing up** (to minimize electron–electron repulsion).",
+    "zhDefinition": "在填充**能量相同的轨道**时，电子总是**先以相同自旋方向（平行自旋）单独占据各个轨道**，然后再**成对填充**（以减小电子间排斥力）。",
+    "goal": "memorize",
+    "code": "1.3.5",
+    "level": "SL"
+  },
+  {
+    "term": "Valence electrons",
+    "zhTerm": "价电子",
+    "definition": "The electrons located in the outermost main energy level (highest n) of an atom, which determine its chemical properties.",
+    "zhDefinition": "位于原子最外层主能级（最大 n 值）上的电子，决定原子的化学性质。",
+    "goal": "recognize",
+    "code": "1.3.5",
+    "level": "SL"
+  },
+  {
+    "term": "Core electrons",
+    "zhTerm": "内层电子",
+    "definition": "Inner-shell electrons located below the valence shell that are not involved in chemical bonding.",
+    "zhDefinition": "位于价电子层以下的内层电子，不参与化学成键。",
+    "goal": "recognize",
+    "code": "1.3.5",
+    "level": "SL"
+  },
+  {
+    "term": "Mole (n)",
+    "zhTerm": "摩尔",
+    "definition": "The **SI unit for amount of substance**; the amount of substance containing **6.02 × 10²³ elementary entities** (atoms, molecules, ions, electrons, or formula units).",
+    "zhDefinition": "**物质的量的国际标准单位（SI 单位）**；指包含 **6.02 × 10²³ 个基本微粒**（原子、分子、离子、电子或化学式单元）的物质的量。",
+    "goal": "memorize",
+    "code": "1.4.1",
+    "level": "SL"
+  },
+  {
+    "term": "Avogadro constant",
+    "zhTerm": "阿伏伽德罗常数",
+    "definition": "The number of elementary entities in one mole of any substance, equal to 6.02 × 10²³ mol⁻¹ (provided in the IB Data Booklet).",
+    "zhDefinition": "1 摩尔任何物质中所含基本微粒的数目，等于 6.02 × 10²³ mol⁻¹（载于 IB 数据手册）。",
+    "goal": "recognize",
+    "code": "1.4.1",
+    "level": "SL"
+  },
+  {
+    "term": "Elementary entity",
+    "zhTerm": "基本微粒",
+    "definition": "The specific particle being counted in a mole calculation (such as an atom, molecule, ion, electron, or formula unit), which must be specified.",
+    "zhDefinition": "摩尔计算中计数的特定微粒（如原子、分子、离子、电子或化学式单元），必须明确指明。",
+    "goal": "recognize",
+    "code": "1.4.1",
+    "level": "SL"
+  },
+  {
+    "term": "Relative formula mass (Mᵣ)",
+    "zhTerm": "相对式量",
+    "definition": "The weighted average mass of one formula unit of a substance relative to 1/12th the mass of a carbon-12 (¹²C) atom (sum of the relative atomic masses of all atoms in the formula; has no units).",
+    "zhDefinition": "物质一个化学式单元的加权平均质量与一个碳-12（¹²C）原子质量的 1/12 之比（化学式中所有原子相对原子质量之和；无单位）。",
+    "goal": "recognize",
+    "code": "1.4.1",
+    "level": "SL"
+  },
+  {
+    "term": "Molar mass (M)",
+    "zhTerm": "摩尔质量",
+    "definition": "The mass of one mole of a substance, with units of g mol⁻¹ (numerically equal to Aᵣ or Mᵣ; related by n = m / M).",
+    "zhDefinition": "1 摩尔物质的质量，单位为 g mol⁻¹（在数值上等于 Aᵣ 或 Mᵣ；关系式为 n = m / M）。",
+    "goal": "recognize",
+    "code": "1.4.1",
+    "level": "SL"
+  },
+  {
+    "term": "Empirical formula",
+    "zhTerm": "实验式（最简式）",
+    "definition": "The formula that gives the **simplest whole-number ratio** of atoms of each element present in a compound.",
+    "zhDefinition": "表示化合物中各元素原子**最简整数比**的化学式。",
+    "goal": "memorize",
+    "code": "1.4.4",
+    "level": "SL"
+  },
+  {
+    "term": "Molecular formula",
+    "zhTerm": "分子式",
+    "definition": "The formula that gives the **actual number of atoms** of each element present in a **single molecule** **of a compound** (a whole-number multiple of the empirical formula).",
+    "zhDefinition": "表示化合物**单个分子**中各元素**实际原子数**的化学式（实验式的整数倍）。",
+    "goal": "memorize",
+    "code": "1.4.4",
+    "level": "SL"
+  },
+  {
+    "term": "Percentage composition by mass",
+    "zhTerm": "质量百分比组成",
+    "definition": "The percentage by mass of each element present in a compound, calculated as (total mass of element in formula / molar mass of compound) × 100%, used to determine empirical formulas.",
+    "zhDefinition": "化合物中各元素所占的质量百分比，计算方法为（化学式中该元素的总质量 / 化合物的摩尔质量）× 100%，用于推算实验式。",
+    "goal": "recognize",
+    "code": "1.4.4",
+    "level": "SL"
+  },
+  {
+    "term": "Molar concentration (c)",
+    "zhTerm": "物质的量浓度（摩尔浓度）",
+    "definition": "The amount of solute (in moles) dissolved per unit volume of solution (in dm³), given by c = n / V, with units of mol dm⁻³ (often denoted using square brackets, e.g., [HCl]).",
+    "zhDefinition": "单位体积溶液（以 dm³ 计）中所溶解溶质的物质的量（以 mol 计），公式为 c = n / V，单位为 mol dm⁻³（常用方括号表示，如 [HCl]）。",
+    "goal": "recognize",
+    "code": "1.4.5",
+    "level": "SL"
+  },
+  {
+    "term": "Standard solution",
+    "zhTerm": "标准溶液",
+    "definition": "A solution of **accurately known concentration**, typically prepared by dissolving an accurately weighed mass of a primary standard solute in a volumetric flask and making up to the calibration mark with solvent.",
+    "zhDefinition": "**浓度精确已知**的溶液，通常通过准确称取基准溶质并在容量瓶中用溶剂定容至刻度线配制而成。",
+    "goal": "memorize",
+    "code": "1.4.5",
+    "level": "SL"
+  },
+  {
+    "term": "Dilution",
+    "zhTerm": "稀释",
+    "definition": "The process of decreasing the concentration of a solution by adding more solvent; the amount (moles) of solute remains constant, so c₁V₁ = c₂V₂.",
+    "zhDefinition": "通过加入更多溶剂来降低溶液浓度的过程；溶质的物质的量保持不变，因此满足 c₁V₁ = c₂V₂。",
+    "goal": "recognize",
+    "code": "1.4.5",
+    "level": "SL"
+  },
+  {
+    "term": "Avogadro's law",
+    "zhTerm": "阿伏伽德罗定律",
+    "definition": "**Equal volumes of all ideal gases** at the **same temperature and pressure** contain **equal numbers of particles (moles)**",
+    "zhDefinition": "在**相同温度和压力**下，**等体积的所有理想气体**含有**相同数目的微粒（物质的量）**",
+    "goal": "memorize",
+    "code": "1.4.5",
+    "level": "SL"
+  },
+  {
+    "term": "STP (Standard Temperature and Pressure)",
+    "zhTerm": "标准状况",
+    "definition": "Standard reference conditions for gases defined by IB as 273.15 K (0 °C) and 100 kPa (provided in the IB Data Booklet).",
+    "zhDefinition": "IB 定义的气体标准参考条件，即 273.15 K（0 °C）和 100 kPa（载于 IB 数据手册）。",
+    "goal": "recognize",
+    "code": "1.4.5",
+    "level": "SL"
+  },
+  {
+    "term": "Ideal gas",
+    "zhTerm": "理想气体",
+    "definition": "A theoretical gas composed of moving particles with **negligible (zero) volume**, **no intermolecular forces (attractions/repulsions)** between them, and **perfectly elastic collisions**; obeys the ideal gas equation (PV = nRT) under all conditions.",
+    "zhDefinition": "由运动微粒组成的理论气体，微粒本身**体积可忽略不计（为零）**，微粒间**无分子间作用力（无吸引或排斥）**，且碰撞为**完全弹性碰撞**；在任何条件下均严格遵守理想气体状态方程（PV = nRT）。",
+    "goal": "memorize",
+    "code": "1.5.1",
+    "level": "SL"
+  },
+  {
+    "term": "Elastic collision",
+    "zhTerm": "弹性碰撞",
+    "definition": "A collision between particles in which **total kinetic energy is conserved** (no net loss of kinetic energy).",
+    "zhDefinition": "微粒间发生碰撞时**总动能守恒**（没有动能的净损失）的碰撞。",
+    "goal": "memorize",
+    "code": "1.5.1",
+    "level": "SL"
+  },
+  {
+    "term": "Real gas",
+    "zhTerm": "真实气体",
+    "definition": "A gas whose particles have a **finite (non-negligible) volume** and experience **intermolecular forces of attraction**, causing it to **deviate from ideal gas behaviour**.",
+    "zhDefinition": "微粒具有**有限（不可忽略）的体积**且存在**分子间吸引力**的气体，从而导致其**偏离理想气体行为**。",
+    "goal": "memorize",
+    "code": "1.5.1",
+    "level": "SL"
+  },
+  {
+    "term": "Pressure (P)",
+    "zhTerm": "压强 / 压力",
+    "definition": "The **force exerted per unit area** by gas particles **colliding with the walls of the container** (SI unit: pascal, Pa, where 1 kPa = 1000 Pa).",
+    "zhDefinition": "气体微粒**撞击容器壁**时在**单位面积上施加的力**（国际标准单位：帕斯卡，Pa，1 kPa = 1000 Pa）。",
+    "goal": "memorize",
+    "code": "1.5.4",
+    "level": "SL"
+  },
+  {
+    "term": "Combined gas law",
+    "zhTerm": "联合气体定律",
+    "definition": "Equation combining Boyle's, Charles's, and Gay-Lussac's laws for a fixed amount of ideal gas: P₁V₁ / T₁ = P₂V₂ / T₂ (temperature must be in Kelvin; provided in the IB Data Booklet).",
+    "zhDefinition": "结合波义耳定律、查理定律和盖-吕萨克定律的定质量理想气体方程：P₁V₁ / T₁ = P₂V₂ / T₂（温度必须使用开尔文；载于 IB 数据手册）。",
+    "goal": "recognize",
+    "code": "1.5.4",
+    "level": "SL"
+  },
+  {
+    "term": "Ideal gas equation (PV = nRT)",
+    "zhTerm": "理想气体状态方程",
+    "definition": "Equation relating pressure (P, in Pa), volume (V, in m³), amount of gas (n, in mol), gas constant (R), and absolute temperature (T, in K); provided in the IB Data Booklet.",
+    "zhDefinition": "描述压强（P，单位 Pa）、体积（V，单位 m³）、气体物质的量（n，单位 mol）、气体常数（R）和绝对温度（T，单位 K）之间关系的方程（载于 IB 数据手册）。",
+    "goal": "recognize",
+    "code": "1.5.4",
+    "level": "SL"
+  },
+  {
+    "term": "Gas constant (R)",
+    "zhTerm": "气体常数",
+    "definition": "The universal proportionality constant in the ideal gas equation, equal to 8.31 J K⁻¹ mol⁻¹ (provided in the IB Data Booklet).",
+    "zhDefinition": "理想气体状态方程中的通用比例常数，数值为 8.31 J K⁻¹ mol⁻¹（载于 IB 数据手册）。",
+    "goal": "recognize",
+    "code": "1.5.4",
+    "level": "SL"
+  },
+  {
+    "term": "SI unit conversions for gases",
+    "zhTerm": "气体国际标准单位换算",
+    "definition": "Required unit conversions for PV = nRT: pressure in Pa (1 kPa = 10³ Pa), volume in m³ (1 dm³ = 10⁻³ m³; 1 cm³ = 10⁻⁶ m³), and temperature in K (T(K) = t(°C) + 273.15).",
+    "zhDefinition": "使用 PV = nRT 时所需的单位换算：压强换算为 Pa（1 kPa = 10³ Pa），体积换算为 m³（1 dm³ = 10⁻³ m³；1 cm³ = 10⁻⁶ m³），温度换算为 K（T(K) = t(°C) + 273.15）。",
+    "goal": "recognize",
+    "code": "1.5.4",
+    "level": "SL"
+  }
+]
